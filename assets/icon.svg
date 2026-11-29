@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><rect x="40" y="40" width="944" height="944" rx="200" fill="#111113" stroke="#2a2a2f" stroke-width="8"/><g transform="translate(512 512) scale(36) translate(-12 -12.6)">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 11.6 C12 15 12.3 18.4 12.9 21.6" stroke="#f2f2f4" stroke-width=".5"/>
+  <g stroke="#ff2d95" stroke-width=".55">
+    <path d="M12 11 C10 11 7.6 11.6 6.8 13.2 C6.4 14 7.2 14.7 7.8 14"/>
+    <path d="M12 11 C14 11 16.4 11.6 17.2 13.2 C17.6 14 16.8 14.7 16.2 14"/>
+    <path d="M12 10.9 C10.6 10 9 9.7 7.9 10.3 C7.2 10.7 7.5 11.5 8.2 11.2"/>
+    <path d="M12 10.9 C13.4 10 15 9.7 16.1 10.3 C16.8 10.7 16.5 11.5 15.8 11.2"/>
+    <path d="M12 11.2 C11 12.4 10.4 14 10.8 15.2 C11 15.8 11.7 15.5 11.5 14.9"/>
+    <path d="M12 11.2 C13 12.4 13.6 14 13.2 15.2 C13 15.8 12.3 15.5 12.5 14.9"/>
+  </g>
+  <g stroke="#ff2d95" stroke-width=".3">
+    <path d="M12 10.8 C10.5 8.5 8 6.4 5 6"/><path d="M12 10.8 C13.5 8.5 16 6.4 19 6"/>
+    <path d="M12 10.8 C11 8 9.6 5.2 7.6 3.6"/><path d="M12 10.8 C13 8 14.4 5.2 16.4 3.6"/>
+    <path d="M12 10.8 C9.6 9.6 6.4 9.4 3.8 10.2"/><path d="M12 10.8 C14.4 9.6 17.6 9.4 20.2 10.2"/>
+  </g>
+  <g fill="#ff2d95">
+    <circle cx="5" cy="6" r=".38"/><circle cx="19" cy="6" r=".38"/><circle cx="7.6" cy="3.6" r=".38"/>
+    <circle cx="16.4" cy="3.6" r=".38"/><circle cx="3.8" cy="10.2" r=".38"/><circle cx="20.2" cy="10.2" r=".38"/>
+  </g>
+</g>
+</g></svg>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lycosium</title>
+  <meta name="description" content="Lycosium : une app de bureau sobre pour TeamSpeak 3. Salons, qui parle, chat, pokes, et un thème TS3 assorti.">
+  <meta property="og:title" content="Lycosium">
+  <meta property="og:description" content="TeamSpeak 3, en mieux. Une app de bureau sobre qui pilote TeamSpeak, avec un thème assorti.">
+  <meta property="og:image" content="https://linor240.github.io/lycosium/assets/apercu.png">
+  <meta name="theme-color" content="#111113">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">
+      <img src="assets/icon.svg" alt="" width="28" height="28">
+      <span>Lycosium</span>
+    </a>
+    <span class="m top-meta"><span class="ver"></span>Windows</span>
+    <a class="m top-link" href="https://github.com/linor240/lycosium/releases">Versions</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-txt">
+        <p class="m kicker">Pour TeamSpeak 3</p>
+        <h1>TeamSpeak,<br>en mieux.</h1>
+        <p class="lead">Une app de bureau sobre qui pilote TeamSpeak&nbsp;: qui est où, qui parle, le chat, les pokes. Avec un thème TS3 assorti. Tu l'installes une fois, les mises à jour arrivent toutes seules.</p>
+        <div class="cta">
+          <a id="dl" class="btn" href="https://github.com/linor240/lycosium/releases/latest">
+            <svg viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+            Télécharger pour Windows
+          </a>
+          <span id="dl-meta" class="m dl-meta">Windows 10 / 11</span>
+        </div>
+        <a class="m more" href="#installer">Comment installer ↓</a>
+      </div>
+      <figure class="shot">
+        <img src="assets/apercu.png" alt="Lycosium : salons, présents, bande « en onde » et chat" width="1280" height="800">
+      </figure>
+    </section>
+
+    <section class="block">
+      <div class="label m"><span>Ce qu'il fait</span><i></i><b>06</b></div>
+      <ol class="features">
+        <li><span class="m n">01</span><div><h3>Salons et présents</h3><p>Tous les salons numérotés, qui est dedans, qui est absent ou a coupé son micro. Un clic sur un salon pour le rejoindre.</p></div></li>
+        <li><span class="m n">02</span><div><h3>En onde</h3><p>Une bande en haut te montre qui parle dans ton salon, en direct, avec un petit vumètre à côté de chaque nom.</p></div></li>
+        <li><span class="m n">03</span><div><h3>Pupitre</h3><p>Micro, son, absent&nbsp;: trois touches en bas à gauche, toujours à portée.</p></div></li>
+        <li><span class="m n">04</span><div><h3>Chat</h3><p>Salon, serveur, messages privés et pokes, au même endroit. Un clic sur quelqu'un pour lui écrire ou le poker.</p></div></li>
+        <li><span class="m n">05</span><div><h3>Thème TS3 inclus</h3><p>Le thème sombre <span class="m">Onyx</span> (et sa variante <span class="m">Onyx Glass</span>) est installé dans TeamSpeak avec l'app.</p></div></li>
+        <li><span class="m n">06</span><div><h3>Mises à jour automatiques</h3><p>Quand une nouvelle version sort, un point blanc <span class="m">MAJ</span> apparaît. Un clic, et c'est à jour.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="block" id="installer">
+      <div class="label m"><span>Installer</span><i></i><b>03</b></div>
+      <ol class="steps">
+        <li>
+          <span class="m n">01</span>
+          <div>
+            <h3>Lance l'installateur</h3>
+            <p>Pas besoin des droits administrateur. Si Windows affiche «&nbsp;Windows a protégé votre ordinateur&nbsp;», clique sur <b>Informations complémentaires</b> puis <b>Exécuter quand même</b>&nbsp;: l'app n'est pas signée par un éditeur payant, c'est normal.</p>
+          </div>
+        </li>
+        <li>
+          <span class="m n">02</span>
+          <div>
+            <h3>Active ClientQuery dans TeamSpeak</h3>
+            <p><span class="m path">Outils → Options → Addons</span>&nbsp;: vérifie que <b>ClientQuery</b> est activé. C'est ce qui permet à Lycosium de parler à TeamSpeak, sur ton PC uniquement.</p>
+          </div>
+        </li>
+        <li>
+          <span class="m n">03</span>
+          <div>
+            <h3>Choisis le thème (facultatif)</h3>
+            <p><span class="m path">Outils → Options → Design</span>&nbsp;: style <b>Onyx</b> ou <b>Onyx Glass</b>, puis redémarre TeamSpeak.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="block">
+      <div class="label m"><span>Questions</span><i></i></div>
+      <div class="faq">
+        <details>
+          <summary>Est-ce que ça remplace TeamSpeak&nbsp;?</summary>
+          <p>Non. TeamSpeak 3 doit être lancé&nbsp;: c'est lui qui gère la voix. Lycosium l'affiche et le pilote. Les réglages audio, le push-to-talk et les permissions restent dans TeamSpeak.</p>
+        </details>
+        <details>
+          <summary>C'est sûr&nbsp;?</summary>
+          <p>Lycosium ne parle qu'à TeamSpeak, sur ton propre PC (adresse locale). Il n'envoie rien ailleurs, à part la vérification des mises à jour sur GitHub. Chaque mise à jour est signée&nbsp;: l'app refuse un fichier qui ne vient pas de nous.</p>
+        </details>
+        <details>
+          <summary>Ça affiche «&nbsp;TeamSpeak n'est pas lancé&nbsp;»</summary>
+          <p>Lance TeamSpeak 3 et vérifie que ClientQuery est activé (étape 02). Lycosium se reconnecte tout seul.</p>
+        </details>
+        <details>
+          <summary>Les anciens messages n'apparaissent pas</summary>
+          <p>Normal&nbsp;: TeamSpeak ne donne pas l'historique. Lycosium affiche tout ce qui arrive depuis son ouverture.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot m">
+    <span>Lycosium · projet perso entre amis, non officiel, sans lien avec TeamSpeak Systems.</span>
+    <a href="https://github.com/linor240/lycosium">GitHub</a>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

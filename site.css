@@ -1,0 +1,104 @@
+/* Lycosium — site. Même DA que l'app : plat, filets 1 px, mono pour les étiquettes.
+   Le rose n'existe que dans le lycoris (logo). */
+:root {
+  --fond: #111113;
+  --surface: #17171a;
+  --carte: #1f1f23;
+  --bord: #2a2a2f;
+  --filet: #202024;
+  --texte: #ececf0;
+  --doux: #9a9aa2;
+  --eteint: #6b6b73;
+  --blanc: #f2f2f4;
+  --mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 16px/1.6 Inter, "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.m { font-family: var(--mono); }
+svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+/* ---------- barre du haut ---------- */
+.top {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 16px;
+  max-width: 1160px; margin: 0 auto; padding: 16px 24px; background: var(--fond);
+}
+.top::after { content: ""; position: absolute; left: 24px; right: 24px; bottom: 0; height: 1px; background: var(--filet); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; letter-spacing: -.01em; }
+.brand img { border-radius: 7px; }
+.top-meta { font-size: 12px; color: var(--eteint); flex: 1; }
+.top-link { font-size: 12px; color: var(--doux); text-decoration: none; text-transform: uppercase; letter-spacing: .08em; }
+.top-link:hover { color: var(--texte); }
+
+main { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+/* ---------- hero ---------- */
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; padding: 72px 0 88px; }
+.kicker { margin: 0 0 18px; font-size: 12px; color: var(--eteint); text-transform: uppercase; letter-spacing: .14em; }
+h1 { margin: 0; font-size: clamp(30px, 11vw, 72px); line-height: 1.02; letter-spacing: -.035em; font-weight: 700; }
+.lead { margin: 22px 0 32px; color: var(--doux); font-size: 18px; max-width: 30em; }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 10px; padding: 13px 20px; border-radius: 8px;
+  background: var(--blanc); color: #111113; text-decoration: none; font-weight: 600;
+}
+.btn:hover { background: #fff; }
+.btn:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--blanc); outline-offset: 3px; }
+.dl-meta { font-size: 12px; color: var(--eteint); }
+.more { display: inline-block; margin-top: 28px; font-size: 12px; color: var(--doux); text-decoration: none; text-transform: uppercase; letter-spacing: .08em; }
+.more:hover { color: var(--texte); }
+.shot { margin: 0; border: 1px solid var(--bord); border-radius: 10px; overflow: hidden; background: var(--surface); }
+.shot img { display: block; width: 100%; height: auto; }
+
+/* ---------- blocs ---------- */
+.block { padding: 8px 0 72px; }
+.label { display: flex; align-items: center; gap: 12px; font-size: 12px; color: var(--eteint); text-transform: uppercase; letter-spacing: .14em; margin-bottom: 8px; }
+.label i { flex: 1; height: 1px; background: var(--filet); }
+.label b { font-weight: 400; }
+
+.features { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.features li, .steps li { display: flex; gap: 16px; padding: 26px 24px 26px 0; border-bottom: 1px solid var(--filet); }
+.features li:nth-child(3n+2), .features li:nth-child(3n+3) { padding-left: 24px; border-left: 1px solid var(--filet); }
+.n { font-size: 12px; color: var(--eteint); padding-top: 4px; }
+h3 { margin: 0 0 6px; font-size: 16px; font-weight: 600; letter-spacing: -.01em; }
+.features p, .steps p { margin: 0; color: var(--doux); font-size: 15px; }
+.features p .m, .steps .path { font-size: 13px; color: var(--texte); }
+.steps b, .faq b { color: var(--texte); font-weight: 500; }
+
+.steps { list-style: none; margin: 0; padding: 0; }
+.steps li { padding: 26px 0; max-width: 760px; }
+.steps .path { white-space: nowrap; }
+
+.faq { max-width: 760px; }
+.faq details { border-bottom: 1px solid var(--filet); }
+.faq summary { cursor: pointer; list-style: none; padding: 20px 0; font-weight: 500; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--mono); color: var(--eteint); }
+.faq details[open] summary::after { content: "−"; }
+.faq p { margin: 0 0 20px; color: var(--doux); font-size: 15px; }
+
+.foot {
+  max-width: 1160px; margin: 0 auto; padding: 28px 24px 40px; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap;
+  font-size: 12px; color: var(--eteint); border-top: 1px solid var(--filet);
+}
+.foot a { color: var(--doux); text-decoration: none; }
+.foot a:hover { color: var(--texte); }
+
+/* ---------- tailles ---------- */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 40px; padding: 48px 0 64px; }
+  .features { grid-template-columns: minmax(0, 1fr); }
+  .features li, .features li:nth-child(3n+2), .features li:nth-child(3n+3) { padding: 22px 0; border-left: 0; }
+}
+@media (max-width: 520px) {
+  .top, main { padding-left: 16px; padding-right: 16px; }
+  .top::after { left: 16px; right: 16px; }
+  .top-meta { display: none; }
+  .top-link { margin-left: auto; }
+  .lead { font-size: 16px; }
+  .btn { width: 100%; justify-content: center; }
+  .steps .path { white-space: normal; }
+  .foot { padding-left: 16px; padding-right: 16px; }
+}
